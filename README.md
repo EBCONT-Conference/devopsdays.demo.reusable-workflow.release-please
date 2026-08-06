@@ -1,4 +1,4 @@
-# DevOpsDays release please reusable workflow
+# Release please reusable workflow
 
 ## About
 
